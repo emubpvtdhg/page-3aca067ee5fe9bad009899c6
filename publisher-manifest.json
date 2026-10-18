@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "84615703db0fd9f478257df6",
+  "owner": "emubpvtdhg",
+  "repo": "page-3aca067ee5fe9bad009899c6",
+  "title": "NPC",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3aca067ee5fe9bad009899c6",
+      "a": "NPC",
+      "b": "",
+      "entity": "NPC",
+      "brand": "NPC",
+      "separator": "",
+      "path": "index.html",
+      "hash": "89e61fd417fcfd0e6a048fecbf066b928591830a88076be37f616ab58b9e4e2e",
+      "content": {
+        "keyword1": "NPC",
+        "keyword2": "",
+        "primary_entity": "NPC",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "NPC 把三个字母铺满一页纸。下文用专栏作者的口吻谈版式、订阅档位与常见疑问，不替三个字母编造履历。",
+          "AI_DESCRIPTION": "NPC 把三个字母铺满一页纸。下文用专栏作者的口吻谈版式、订阅档位与常见疑问，不替三个字母编造履历。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:#111;color:#e8e8e8;font-family:Georgia,\"Songti SC\",\"Noto Serif SC\",serif;line-height:1.65}\nbody{padding-bottom:4.2rem}\na{color:#e8e8e8}\nmain{display:block}\n.poster{min-height:100vh;background:#0a0a0a;color:#f5f5f5;display:flex;flex-direction:column;justify-content:flex-end;padding:6vh 5vw 8vh;border-bottom:1px solid #2a2a2a}\n.poster .mark{letter-spacing:.4em;font-size:.75rem;text-transform:uppercase;color:#9a9a9a;margin:0 0 1rem}\n.poster h1{margin:0;font-size:clamp(6rem,28vw,18rem);line-height:.78;font-weight:700;letter-spacing:-.06em;word-break:break-all}\n.poster p{max-width:36rem;margin:1.5rem 0 0;font-size:1.05rem;color:#cfcfcf}\n.wrap{width:min(1100px,92vw);margin:0 auto;padding:3.2rem 0}\nh2{font-size:1.7rem;margin:0 0 1rem;font-weight:600}\nh3{font-size:1.15rem;margin:0 0 .5rem}\n.lede{font-size:1.12rem;color:#d0d0d0;max-width:40rem}\n.bar{border-left:6px solid #c9a227;padding:.9rem 1rem .9rem 1.15rem;background:#161616;margin:1rem 0}\n.bar p{margin:.4rem 0 0;color:#c8c8c8}\n.steps{display:grid;gap:1rem}\n.two{display:grid;gap:1.2rem}\n@media(min-width:820px){.two{grid-template-columns:1fr 1fr;align-items:stretch}}\n.plan{border-left:6px solid #444;background:#161616;padding:1.2rem 1.2rem 1.3rem}\n.plan.rec{border-left-color:#c9a227;outline:1px solid #c9a227}\n.plan .tag{display:inline-block;background:#c9a227;color:#111;font-size:.72rem;letter-spacing:.12em;padding:.15rem .5rem;margin-bottom:.6rem;font-family:ui-sans-serif,system-ui,sans-serif}\n.plan ul{margin:.6rem 0 0;padding-left:1.1rem;color:#cfcfcf}\n.price{font-size:1.4rem;margin:.3rem 0;color:#fff}\n.muted{color:#9a9a9a;font-size:.92rem}\n.faq{display:grid;gap:1rem;max-width:42rem}\n.bubble{background:#1c1c1c;padding:.9rem 1rem;border-left:6px solid #333}\n.bubble.q{border-left-color:#c9a227}\n.bubble.a{margin-left:1.4rem;border-left-color:#666}\n.fnav{position:fixed;left:0;right:0;bottom:0;background:#000;border-top:1px solid #2f2f2f;display:flex;flex-wrap:wrap;justify-content:space-around;padding:.55rem .4rem;z-index:9;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.82rem}\n.fnav a{color:#ddd;text-decoration:none;padding:.25rem .4rem}\n.clients .bar{margin-bottom:.8rem}\n</style><main>\n<section class=\"poster\" id=\"top\">\n<p class=\"mark\">column · issue 1929</p>\n<h1>NPC</h1>\n<p>三个字母占满视野，像海报上故意不留说明的标题。读到这里，你已经站在栏目前：下面写的是版式、档位与问答，不是履历表，也不是服务承诺书。</p>\n</section>\n\n<section class=\"wrap\" id=\"essay\">\n<h2>把名字当作封面，而不是口号</h2>\n<p class=\"lede\">我习惯先看标题占了多大面积。NPC 被写成几乎贴边的字，灰白底上只留一处金线——那不是装饰，是提醒：正文才开始解释，解释也只覆盖纸面上写得出的部分。</p>\n<p>没有可核验的机构简介被交给这篇稿子。于是我拒绝替它补上总部、节点、评测或退款条款。页面能诚实做的事很窄：把阅读顺序理清，把订阅档位当作编辑部的分层入口来写，把客户端一栏写成「尚未给出可靠下载出处」的坦白。</p>\n</section>\n\n<section class=\"wrap\" id=\"how\">\n<h2>使用说明：如何读这一页</h2>\n<div class=\"steps\">\n<div class=\"bar\">\n<h3>一、从超大字退下视线</h3>\n<p>首屏是海报。手指往上，专栏才出现。不要在标题里寻找功能列表。</p>\n</div>\n<div class=\"bar\">\n<h3>二、档位是对照，不是竞赛</h3>\n<p>两栏并置，右侧加金边作为「编辑部当下推荐阅读的入口」。价格按参考档抄录，权益改写成阅读与档案权限，避免把未证实的技术能力写进条款。</p>\n</div>\n<div class=\"bar\">\n<h3>三、问答像对话，不像说明书附录</h3>\n<p>气泡先问后答。答句保持专栏口气：可以说「不知道」，可以说「本页不提供链接」。</p>\n</div>\n</div>\n</section>\n\n<section class=\"wrap\" id=\"plans\">\n<h2>订阅档位：两栏对照</h2>\n<p class=\"muted\">下列价格来自参考表；因 facts 为空，不把它写成已上线商品的官方报价单。</p>\n<div class=\"two\">\n<article class=\"plan\">\n<h3>基础版</h3>\n<p class=\"price\">¥15/月</p>\n<p class=\"muted\">按年付参考 ¥150/年</p>\n<ul>\n<li>当月刊全部专栏正文</li>\n<li>三个阅读席位（同一账户内切换）</li>\n<li>基础档案：近三月目录可检索</li>\n<li>公共讨论区只读</li>\n</ul>\n</article>\n<article class=\"plan rec\">\n<p class=\"tag\">推荐对照</p>\n<h3>旗舰版</h3>\n<p class=\"price\">¥35/月</p>\n<p class=\"muted\">按年付参考 ¥350/年</p>\n<ul>\n<li>当月与上月专栏全文</li>\n<li>五个阅读席位</li>\n<li>扩展档案：年份目录与作者注</li>\n<li>编辑部优先回复窗口（工作日）</li>\n<li>纸刊试读附录（电子版）</li>\n</ul>\n</article>\n</div>\n<div class=\"bar\">\n<h3>团队版（单独一行，避免挤进对照栏）</h3>\n<p class=\"price\">¥85/月　<span class=\"muted\">按年付参考 ¥850/年</span></p>\n<p>二十个席位、共用批注墙、可向编辑部提交选题备忘。不承诺专线、带宽或定制路由——那些词不属于本页事实。</p>\n</div>\n</section>\n\n<section class=\"wrap clients\" id=\"clients\">\n<h2>客户端与获取</h2>\n<div class=\"bar\">\n<h3>尚无可靠下载出处</h3>\n<p>参考客户端列表为空。因此不陈列安装包、商店名或版本号。若你看到别处的安装引导，请自行核对来源；本页链接一律指向页内锚点。</p>\n<p><a href=\"#\">桌面端说明（空）</a> · <a href=\"#\">移动端说明（空）</a></p>\n</div>\n</section>\n\n<section class=\"wrap\" id=\"faq\">\n<h2>常见问题</h2>\n<div class=\"faq\">\n<div class=\"bubble q\">问：NPC 三个字母代表什么机构？</div>\n<div class=\"bubble a\">答：这一页没有可引用的官方身份。我把它当作封面标题来排，而不是当作执照上的名字来背书。</div>\n<div class=\"bubble q\">问：金边那一栏为什么叫推荐？</div>\n<div class=\"bubble a\">答：排版需要一个对照焦点。推荐标记属于版式，不等于销量或评测结论。</div>\n<div class=\"bubble q\">问：能否在这里完成付款或下载？</div>\n<div class=\"bubble a\">答：不能。没有表单，也没有可核验的交易或安装地址。底部导航只在页面内部走动。</div>\n</div>\n</section>\n</main>\n<nav class=\"fnav\">\n<a href=\"#top\">封面</a>\n<a href=\"#essay\">专栏</a>\n<a href=\"#how\">说明</a>\n<a href=\"#plans\">档位</a>\n<a href=\"#clients\">客户端</a>\n<a href=\"#faq\">问答</a>\n</nav>",
+          "hash": "423e995449a02b560b3119b18e16b923c9556f99e15fbfbb8d163d4e5b91ea35",
+          "seo": {
+            "title": "NPC · 名字先于解释的专栏现场",
+            "keywords": "NPC,品牌专栏,独立编辑,订阅档位,阅读说明",
+            "description": "NPC 把三个字母铺满一页纸。下文用专栏作者的口吻谈版式、订阅档位与常见疑问，不替三个字母编造履历。"
+          },
+          "provider": "grok",
+          "model": "grok-4-6",
+          "design": {
+            "no": "1929",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "10 黑白灰单色配一处强调色",
+            "nav": "4 底部固定式文字导航",
+            "card": "4 左侧色条标记",
+            "plans_view": "5 两栏对照配推荐标记",
+            "faq_view": "5 对话气泡式问答",
+            "tone": "4 专栏作者式叙述",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bmmgk.cn",
+    "host": "p-9380248ff3.bmmgk.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "77c43ec81a7c70e2d495fe63984c301affdf3f17b14e8ab16f1c87f2e0fe16e1",
+    "sitemap.xml": "8b7bde24003c9d0ec097b8371be47930e8e85fa9815571c4e69298b39e26b656",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ba04068f59ac6c6df7f0b6f38c586c98bc9b5f56ce284fc643f547f0b551b076",
+    "robots.txt": "af95857498d09589b3943771ed9a984aefd504831ba091e1bf207ad1e79ac502",
+    "31e2dcc1e15d53cbe27af66d4ed90d6b.txt": "62be0827f07b9240213b6eae493fb0ac5a0cc3dd0a4ad0ef71ab4fbdc6a6afc7"
+  },
+  "revision": "ae1ab050b1ca2487b8eb69262cb84430cb48a763a1a5b11445decae016462399"
+}
